@@ -1,18 +1,76 @@
-# Resurvey Field Diary
+Resurvey Field Diary
 
-Offline-first mobile web app for Licensed Surveyor LPM records.
+An Offline-First Field Record Management Application
 
-## Deploy
-Upload all files in this folder to the root of a GitHub repository. In **Settings → Pages**, choose deploy from the `main` branch and `/ (root)`. Open the HTTPS Pages URL in Android Chrome and choose **Add to Home screen** or **Install app**.
+Designed & Developed by Rajesh Kumar Shambudu
+Dream Ladders
+Engineering • AI • Cloud • Automation
 
-## Included
-- Auto-suggested sequential LPM number
-- Owner name, survey number and extent in square metres
-- Live conversion to decimal acres and acres + guntas
-- Created timestamp on save and updated timestamp on edit
-- Search, edit, delete, daily totals
-- CSV export for Excel and JSON backup
-- Local browser storage and service-worker offline cache
+---
 
-## Important
-Data is stored only in this browser on this device; no cloud sync. Back up JSON regularly, especially before changing phones or clearing browser data. Conversion: 1 acre = 4,046.8564224 m²; 1 gunta = 101.17141056 m²; 40 guntas = 1 acre. This is a personal record-keeping tool, not an official government resurvey/GNSS application.
+About the Application
+
+Resurvey Field Diary is designed to help Licensed Surveyors maintain and organize their daily resurvey field records efficiently.
+
+The application focuses on offline functionality, local data storage, and convenient record management.
+
+Key Features
+
+- Offline field record management.
+- LPM number and landowner details.
+- Extent calculations and conversions.
+- Local data storage.
+- Record management and editing.
+- Data export and backup options.
+- Restore previously exported records.
+
+Technology
+
+- HTML
+- CSS
+- JavaScript
+- Browser Local Storage
+- Progressive Web App (PWA)
+
+Data Privacy
+
+- Records are stored locally on the user's device.
+- No central cloud database is required.
+- Internet connectivity is not required for normal offline operations after installation and initial setup.
+- Users are responsible for maintaining their own data backups.
+
+Copyright & Ownership
+
+© 2026 Dream Ladders. All Rights Reserved.
+
+Resurvey Field Diary is an original software project designed and developed by Rajesh Kumar Shambudu under the Dream Ladders brand.
+
+The original source code, software design, interface, and other original creative elements are protected by applicable intellectual property laws.
+
+Proprietary Software License
+
+This project is proprietary software.
+
+Unless expressly authorized in writing by the copyright owner, no permission is granted to:
+
+- Copy or reproduce the software or its substantial original source code.
+- Modify or create derivative works.
+- Redistribute or republish the software.
+- Publish the software under another name or identity.
+- Commercially sell, sublicense, or distribute the software.
+
+Viewing the publicly accessible application does not grant ownership or redistribution rights.
+
+For licensing or written permission, contact the copyright owner.
+
+Developer
+
+Rajesh Kumar Shambudu
+Dream Ladders
+Engineering • AI • Cloud • Automation
+
+---
+
+Designed & Developed by Rajesh Kumar Shambudu | Dream Ladders
+
+© 2026 Dream Ladders. All Rights Reserved.
